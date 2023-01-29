@@ -5,8 +5,8 @@ Use in Dialog["Option"], there is a maximum of 3 entries in one dialog. Optional
 |Name|Data|Description|Optional|Default|
 |----|----|-----------|--------|-------|
 |Text|string|the text displayed in the button|❌|
-|Function|function(DialogGUI)|✔|
+|Function|function(DialogGUI)|The function that runs when the option is chose|❌|
 ## Structure
 ```lua
-Dialog.Option = {[1] = {Text = "Hi!", Function = function(GUI:Frame) GUI.Visible = false end}}
+Dialog.Option = {[1] = {Text = "Hi!", Function = function(DialogGUI:Frame) end}}
 ```
