@@ -1,5 +1,5 @@
 # Navigation
-<kbd>[🏠](https://github.com/Ncursor/nc-doc/wiki/home)</kbd>
+
 <details>
 <summary><h2>Objects</h2></summary>
 
