@@ -10,6 +10,6 @@
 <details>
 <summary><h2>Datatypes</h2></summary>
 
->* [DialogEntry](https://github.com/Ncursor/nc-doc/wiki/DialogEntry)
+>* [OptionEntry](https://github.com/Ncursor/nc-doc/wiki/OptionEntry)
 
 </details>
