@@ -1,0 +1,12 @@
+Use in Dialog["Option"], there is a maximum of 3 entries in one dialog. Optionally, an OptionEntry can be indexed with a number(the number is the same the option number)
+
+# Summary
+## Parameter
+|Name|Data|Description|Optional|Default|
+|----|----|-----------|--------|-------|
+|Text|string|the text displayed in the button|❌|
+|Function|function(DialogGUI)|✔|
+## Structure
+```lua
+Dialog.Option = {[1] = {Text = "Hi!", Function = function(GUI:Frame) GUI.Visible = false end}}
+```
