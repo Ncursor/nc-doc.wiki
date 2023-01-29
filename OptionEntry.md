@@ -4,7 +4,7 @@ Use in [Dialog["Option"]](https://github.com/Ncursor/nc-doc/wiki/Dialog#paramete
 ## Parameter
 |Name|Data|Description|Optional|Default|
 |----|----|-----------|:------:|-------|
-|Text|string|the text displayed on the button|❌|
+|Text|string|the text displayed on the option's button|❌|
 |Function|function(DialogGUI)|The function that runs when the option is chose|❌|
 ## Structure
 ```lua
