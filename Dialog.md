@@ -2,7 +2,9 @@ Dialog is a ModuleScript Object parented under Humanoid. Dialog is used to for s
 
 # **Summary**
 ## Parameters
-|Name|Data|Description|Required|Default|
+|Name|Data|Description|Optional|Default|
 |----|----|-----------|--------|-------|
 |Name|string|Display the name of the NPC|✔|NPC's DisplayName|
 |Init|string|The initial NPC's line|❌|
+|Option|{OptionEntry}|Conversation options that<br> players can choose from|✔|
+|End|string|End options of the conversation|❌
