@@ -1,4 +1,4 @@
-### API Docs
+## Navigation
 <details>
 <summary>Objects</summary>
 
