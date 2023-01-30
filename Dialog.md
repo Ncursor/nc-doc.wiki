@@ -5,10 +5,10 @@ In order for it to work the modulescript must be named "Dialog"
 ## Parameter
 |Name|Data|Description|Optional|Default|
 |----|----|-----------|:--------:|-------|
-|Name|[string]()|Display the name of the NPC|✔|NPC's DisplayName|
-|Init|[string]()|The initial NPC's line|❌|
+|Name|[string](string)|Display the name of the NPC|✔|NPC's DisplayName|
+|Init|[string](string)|The initial NPC's line|❌|
 |Option|{[OptionEntry](OptionEntry)}|Conversation options that<br> players can choose from|✔|
-|End|[string]()|End options of the conversation|✔|"[End]"
+|End|[string](string)|End options of the conversation|✔|"[End]"
 
 ## Structure
 ```lua
