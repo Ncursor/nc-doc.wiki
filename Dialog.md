@@ -5,14 +5,16 @@ In order for it to work the modulescript must be named "Dialog"
 ## Parameter
 |Name|Data|Description|Optional|Default|
 |----|----|-----------|:--------:|-------|
-|Name|[string](string)|Display the name of the NPC|✔|NPC's DisplayName|
-|Init|[string](string)|The initial NPC's line|❌|
-|Option|{[OptionEntry](OptionEntry)}|Conversation options that<br> players can choose from|✔|
-|End|[string](string)|End options of the conversation|✔|"[End]"
+|Layer|number|Represent the current layer<br>on the dialog tree.<br>Typically should be set to 0|✓|0
+|Name|[string](string)|Display the name of the NPC|✓|NPC's DisplayName|
+|Init|[string](string)|The initial NPC's line|X|
+|Option|{[OptionEntry](OptionEntry)}|Conversation options that<br> players can choose from|✓|
+|End|[string](string)|End options of the conversation|✓|"[End]"
 
 ## Structure
 ```lua
 local Dialog = {}
+Dialog.Layer = 0
 Dialog.Name = ""
 Dialog.Init = ""
 Dialog.Option = {{Text = "", Function = function(DialogGUI:Frame) end}}
